@@ -1,0 +1,25 @@
+{
+  "name": "article-to-podcast",
+  "version": "1.0.0",
+  "description": "Convert articles to podcast audio using LLM + TTS",
+  "main": "dist/index.js",
+  "bin": {
+    "article-to-podcast": "./dist/index.js",
+    "a2p": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["podcast", "tts", "article", "summarize", "audio"],
+  "author": "Mengyang Liu",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0"
+  }
+}
